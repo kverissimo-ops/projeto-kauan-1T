@@ -1,0 +1,8 @@
+:root{
+  --cor -primaria:#183C63;
+--cor-secundaria:#3782d2;
+--cor-fundo:#ffffff;
+--cor-texto:#151428;
+--cor-contraste:#f3eef7;
+--cor-botao:#f9f9f9;
+--fonte-texo:'Segoe Ui',sans-serif;
