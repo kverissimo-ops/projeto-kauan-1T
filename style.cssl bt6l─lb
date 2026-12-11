@@ -6,3 +6,25 @@
 --cor-contraste:#f3eef7;
 --cor-botao:#f9f9f9;
 --fonte-texo:'Segoe Ui',sans-serif;
+}
+*{
+transition:background-color 0.8s
+ease;
+}
+.tema-escuro{
+--cor-primaria:#A6CEFE;
+--cor-secundaria:#98caff;
+--cor-texto:#ffffff;
+--cor-comtraste:#1e293b;
+--cor-botao:#151428;
+}
+.tema-escuro p{
+  color: var(--cor-texto);
+}
+tema-escuro header p {
+color:var(--cor-contraste);
+font-weight:600;
+}
+tema-escuro a {
+color:var(--cor-secundaria);}
+
