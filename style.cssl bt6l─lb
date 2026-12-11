@@ -21,10 +21,31 @@ ease;
 .tema-escuro p{
   color: var(--cor-texto);
 }
-tema-escuro header p {
+.tema-escuro header p {
 color:var(--cor-contraste);
 font-weight:600;
 }
-tema-escuro a {
-color:var(--cor-secundaria);}
+.tema-escuro a {
+color:var(--cor-secundaria);
+}
+.tema-escuro button{
+border:none;
+background-color:var(--cor-botao);
+color:var(--cor-texto);
+}
+.tema-escuro article {
+background-color: #f7eeee0c;
+}
+.tema-escuro h2{
+color:var(--cor-primaria);
+}
+.tema-escuro .artigo-autor{
+color:var(--cor-secundaria);
+}
+.tema-escuro .btn-tema-escuro {
+background-color:var(--cor-
+secundaria);
+}
+body{
+
 
